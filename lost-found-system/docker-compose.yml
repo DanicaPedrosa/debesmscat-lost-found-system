@@ -1,0 +1,12 @@
+services:
+  lost-found:
+    build: .
+    container_name: debesmscat-lost-found
+    ports:
+      - "3000:3000"
+    volumes:
+      - lostfound-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  lostfound-data:

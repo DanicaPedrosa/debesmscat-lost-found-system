@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEBESMSCAT Lost &amp; Found — Sign in</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="login-body">
+  <div class="login-wrap">
+    <div class="login-card">
+      <div class="login-brand">
+        <div class="logo">LF</div>
+        <h1>DEBESMSCAT</h1>
+        <p class="subtitle">Lost &amp; Found Management System</p>
+        <p class="tagline">Dr. Emilio B. Espinosa Sr. Memorial State College of Agriculture and Technology</p>
+      </div>
+      <form id="login-form" autocomplete="off">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="e.g. admin" required />
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Your password" required />
+        <button type="submit" id="login-btn" class="btn primary block">Sign in</button>
+        <div id="login-error" class="error hidden"></div>
+      </form>
+      <div class="demo-box">
+        <strong>Demo accounts</strong>
+        <div class="demo-grid">
+          <button class="demo-btn" data-u="admin" data-p="admin123"><span class="role-dot admin"></span>admin / admin123</button>
+          <button class="demo-btn" data-u="staff" data-p="staff123"><span class="role-dot staff"></span>staff / staff123</button>
+          <button class="demo-btn" data-u="student" data-p="student123"><span class="role-dot student"></span>student / student123</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/js/login.js"></script>
+</body>
+</html>
